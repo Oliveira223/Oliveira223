@@ -1,29 +1,39 @@
 ## Hello! Welcome to my GitHub
-My name is **Pedro H. N. Oliveira**, I'm a **Computer Engineering student** who loves 
-to understand how things work, from hardware to software.
-Seeking opportunities to develop and enhance my skills in computing, with a focus on 
-embedded systems and microelectronics.
 
-**Portfolio:** [oliveira223.com.br](https://oliveira223.com.br)
+[Portfolio](https://oliveira223.com.br) | [LinkedIn](https://www.linkedin.com/in/pedrooliveira223/) | oliveira.phno@gmail.com
 
-### Projects
-- Two Real State Company Dynamic Websites: [Website1](https://imoveisbresolin.com.br) [Website2](https://imoveisenderecocerto.com.br)
-- Martial Arts School Static [Website](https://blackhorses.com.br)
-- Home Server: CasaOS, Jellyfin and Minecraft server via Cloudflare Tunnel
-- Embedded Systems Experiments
+My name is **Pedro H. N. Oliveira**, a **Computer Engineering student** who likes to understand
+how things work, from hardware to software. I design, build and run websites and web apps,
+and my academic focus, where I want to grow, is **embedded systems and microelectronics**.
 
-### Currently Learning & Building
-- C++: STL, pointers, data structures (university + Arduino projects)
-- Hardware & Embedded: H-bridge motor control, PWM, sensors (Arduino / ESP32)
-- Web: HTML · CSS · JS
-- Exposure to: MIPS Assembly, Verilog/SystemVerilog (university coursework)
+### Web design and development
+I run [Oliveira Build](https://oliveirabuild.com), my web studio
+([portfolio by industry](https://oliveirabuild.com/portfolio)).
+I handle design, code and deployment, on a VPS with Docker and Nginx Proxy Manager.
 
-### Contact me
-- Email: oliveira.phno@gmail.com  
-- LinkedIn: [pedrooliveira223](https://www.linkedin.com/in/pedrooliveira223/)
+- [Bresolin](https://imoveisbresolin.com.br) and [Endereço Certo](https://imoveisenderecocerto.com.br): real estate websites with a database
+- [Black Horses](https://blackhorses.com.br): martial arts school
+- [Full Racing](https://frimpressoes3d.oliveirabuild.com): 3D printing catalog with admin panel (payments and order tracking planned)
+
+### Peridot apps (self-hosted)
+Three apps with a shared login, running on my home server: Docker, SQLite,
+Cloudflare Tunnel and deploy on push with GitHub Actions.
+
+- [Study](https://study.peridotstudy.com): study plan, spaced repetition cards, grades and timer
+- [Read](https://read.peridotstudy.com): reading stats
+- [Gym](https://gym.peridotstudy.com): workout volume tracker
+
+### Hardware and embedded
+- [Verilog FPU](https://github.com/Oliveira223/Verilog-FPU): floating point add and subtract
+- [Bulls and Cows](https://github.com/Oliveira223/Bulls_And_Cows-FPGA) and [Digital clock](https://github.com/Oliveira223/FPGA_WATCH) on a Nexys A7 FPGA
+- [LSA robot](https://github.com/Oliveira223/LSA_robot): voice pipeline between a Jetson and a PC
+
+### Tools
+- **Hardware:** C++, Verilog, MIPS Assembly, Arduino, ESP32
+- **Web:** HTML, CSS, TypeScript, React, Astro, Tailwind CSS, Node.js, SQLite
+- **Infra:** Linux, Docker, Cloudflare, GitHub Actions
 
 ### Languages
-- 🇧🇷 Native: Portuguese
-- 🇺🇸 English - Intermediate
+Portuguese (native), English (intermediate)
 
 > _"If at first you don't succeed; call it version 1.0."_
